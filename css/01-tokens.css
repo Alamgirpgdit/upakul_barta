@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Color Palette: Industrial Slate, River Silt & Hazard Rust */
+  --bg-paper: #F4F3EF;
+  --bg-surface: #EAE8E1;
+  --bg-ink: #181C1E;
+  --text-primary: #181C1E;
+  --text-muted: #4E565A;
+  --text-inverse: #F4F3EF;
+  --accent-hazard: #C84B31;
+  --accent-lichen: #2E5A44;
+  --border-rule: #181C1E;
+  --border-hairline: #C7C4BA;
+
+  /* Typography Families */
+  --font-display: 'Noto Sans Bengali', sans-serif;
+  --font-body: 'Noto Serif Bengali', 'Noto Sans Bengali', serif;
+  --font-mono: 'Noto Sans Bengali', monospace;
+
+  /* Modular Type Scale */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-md: 1.25rem;
+  --fs-lg: 1.75rem;
+  --fs-xl: 2.65rem;
+  --fs-masthead: clamp(2.4rem, 5.5vw, 4.75rem);
+
+  /* Spacing & Geometry */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --radius-none: 0px;
+  --container-max: 1340px;
+}

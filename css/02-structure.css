@@ -1,0 +1,262 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-align:justify;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* Header & Navigation Skeleton */
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--border-rule);
+}
+
+.masthead-banner {
+  padding: var(--space-md) 0;
+  border-bottom: 3px solid var(--border-rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-md);
+}
+
+.nav-bar {
+  border-bottom: 1px solid var(--border-rule);
+  background-color: var(--bg-paper);
+  position: relative;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: var(--space-lg);
+  padding: var(--space-xs) 0;
+}
+
+/* Pure-CSS Mobile Drawer Toggle */
+#nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  cursor: pointer;
+  padding: var(--space-xs) 0;
+}
+
+/* Front Page Asymmetric 6fr 4fr 2fr Hero Grid */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 6fr 4fr 2fr;
+  gap: var(--space-md);
+  padding: var(--space-lg) 0;
+  border-bottom: 2px solid var(--border-rule);
+}
+
+.hero-lead {
+  padding-right: var(--space-md);
+  border-right: 1px solid var(--border-rule);
+}
+
+.hero-secondary {
+  padding-right: var(--space-md);
+  border-right: 1px solid var(--border-rule);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.hero-opinion-rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Secondary 3-Column Digest */
+.digest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  padding: var(--space-lg) 0;
+}
+
+/* Desks Page Filter Grid */
+.desk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+  padding: var(--space-lg) 0;
+}
+
+.card-horizontal {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+/* Long-Form Story Layout with Sticky Rail */
+.story-layout {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 68ch);
+  gap: var(--space-xl);
+  padding: var(--space-lg) 0;
+  justify-content: center;
+}
+
+.story-rail {
+  position: sticky;
+  top: var(--space-md);
+  align-self: start;
+}
+
+/* Newsroom Two-Column Layout */
+.newsroom-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  padding: var(--space-lg) 0;
+}
+
+.staff-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+/* Aspect-Ratio Media Locks */
+.ratio-16-10 {
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+}
+
+.ratio-4-5 {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+}
+
+.ratio-1-1 {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-surface);
+}
+
+.ratio-16-10 img,
+.ratio-4-5 img,
+.ratio-1-1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Footer Grid */
+.site-footer {
+  background-color: var(--bg-ink);
+  color: var(--text-inverse);
+  padding: var(--space-xl) 0 var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--text-muted);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1.4fr 1fr;
+  }
+  .hero-opinion-rail {
+    grid-column: span 2;
+    border-top: 1px solid var(--border-rule);
+    padding-top: var(--space-md);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .story-layout {
+    grid-template-columns: 1fr;
+  }
+  .story-rail {
+    position: static;
+    border-bottom: 1px solid var(--border-rule);
+    padding-bottom: var(--space-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .masthead-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-toggle-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+  }
+  .nav-list {
+    display: none;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding-bottom: var(--space-md);
+  }
+  #nav-toggle:checked ~ .nav-list {
+    display: flex;
+  }
+  .hero-grid,
+  .digest-grid,
+  .desk-grid,
+  .newsroom-layout,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-lead,
+  .hero-secondary {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid var(--border-rule);
+    padding-bottom: var(--space-md);
+  }
+  .hero-opinion-rail {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+  .card-horizontal {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+}
+/* Bengali typography and layout refinements */
+body { word-break: normal; }
+.article-body p, .hero-lead > p, .hero-secondary p, .opinion-card p { text-align: justify; }
+.nav-link, .filter-label, .meta-mono, .byline { letter-spacing: 0; }
